@@ -15,7 +15,7 @@ You need:
   `make` stops with an error if either one cannot answer. Every run uses a little of your quota on both.
 
 ```sh
-git clone <this repo> && cd ffmpeg-healing-music
+git clone https://github.com/Aayush-13-cpu/ffmpeg-healing-music.git && cd ffmpeg-healing-music
 python3 -m venv .venv && source .venv/bin/activate
 pip install -r requirements.txt
 python3 test_music.py        # must print: ok
