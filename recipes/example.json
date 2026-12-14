@@ -1,0 +1,9 @@
+{
+ "hz": 432,
+ "seed": 1,
+ "mode": "minor",
+ "layers": {
+  "felt": {"lufs": -19},
+  "air": {"lufs": -38}
+ }
+}
